@@ -6,43 +6,49 @@ function App() {
   return (
     <>
       <h1>Port Folio</h1>
-      <NavLink to="/"
-      style={({isActive}) =>{
-        if(isActive){
-          return { color: "red", fontWeight:"bold"};
-          
-        } else{
-          return {color: "black"};
-        }
-      }}>Home
-      </NavLink>
-      <NavLink to="/"
-      style={({isActive}) =>{
-        if(isActive){
-          return { color: "red", fontWeight:"bold"};
-          
-        } else{
-          return {color: "black"};
-        }
-      }}>Home
-      </NavLink>
-      <NavLink to="/"
-      style={({isActive}) =>{
-        if(isActive){
-          return { color: "red", fontWeight:"bold"};
-          
-        } else{
-          return {color: "black"};
-        }
-      }}>Home
-      </NavLink>
+      <nav>
+        <NavLink
+          to="/"
+          style={({ isActive }) => {
+            if (isActive) {
+              return { color: "red", fontWeight: "bold" };
+            } else {
+              return { color: "black" };
+            }
+          }}
+        >
+          Home
+        </NavLink>
+        <NavLink
+          to="/project"
+          style={({ isActive }) => {
+            if (isActive) {
+              return { color: "red", fontWeight: "bold" };
+            } else {
+              return { color: "black" };
+            }
+          }}
+        >
+          Project
+        </NavLink>
+        <NavLink
+          to="/contact"
+          style={({ isActive }) => {
+            if (isActive) {
+              return { color: "red", fontWeight: "bold" };
+            } else {
+              return { color: "black" };
+            }
+          }}
+        >
+          Contact
+        </NavLink>
+      </nav>
 
-     
       <Routes>
-
-      <Route path="/" element={<Home/>}/>
-      <Route path="/project" element={<Project/>}/>
-      <Route path="/contact" element={<Contact/>}/>
+        <Route path="/" element={<Home />} />
+        <Route path="/project" element={<Project />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </>
   );
