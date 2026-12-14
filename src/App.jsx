@@ -1,4 +1,4 @@
-import { Routes, Route, Link } from "react-router";
+import { Routes, Route, NavLink } from "react-router";
 import Home from "./Home";
 import Project from "./Projects";
 import Contact from "./Contact";
@@ -6,11 +6,38 @@ function App() {
   return (
     <>
       <h1>Port Folio</h1>
-      <nav>
-        <Link to="/">Home</Link>
-        <Link to="/project">Project</Link>
-        <Link to="/contact">Contact</Link>
-      </nav>
+      <NavLink to="/"
+      style={({isActive}) =>{
+        if(isActive){
+          return { color: "red", fontWeight:"bold"};
+          
+        } else{
+          return {color: "black"};
+        }
+      }}>Home
+      </NavLink>
+      <NavLink to="/"
+      style={({isActive}) =>{
+        if(isActive){
+          return { color: "red", fontWeight:"bold"};
+          
+        } else{
+          return {color: "black"};
+        }
+      }}>Home
+      </NavLink>
+      <NavLink to="/"
+      style={({isActive}) =>{
+        if(isActive){
+          return { color: "red", fontWeight:"bold"};
+          
+        } else{
+          return {color: "black"};
+        }
+      }}>Home
+      </NavLink>
+
+     
       <Routes>
 
       <Route path="/" element={<Home/>}/>
