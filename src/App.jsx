@@ -2,6 +2,7 @@ import { Routes, Route, NavLink } from "react-router";
 import Home from "./Home";
 import Project from "./Projects";
 import Contact from "./Contact";
+import Projectdata from "./Projectdata";
 function App() {
   return (
     <>
@@ -43,12 +44,14 @@ function App() {
         >
           Contact
         </NavLink>
+        
       </nav>
 
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/project" element={<Project />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/project/:projectId" element={<Projectdata />} />
       </Routes>
     </>
   );
