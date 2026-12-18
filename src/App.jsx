@@ -7,7 +7,7 @@ function App() {
   return (
     <>
       <h1>Port Folio</h1>
-      <nav>
+      <nav className="bg-white shadow-sm border-b border-gray-100">
         <NavLink
           to="/"
           style={({ isActive }) => {
