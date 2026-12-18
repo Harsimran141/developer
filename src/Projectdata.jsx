@@ -13,7 +13,7 @@ function Projectdata() {
       <h2 className="text-3xl font-bold text-gray-900 mt-2">{project.title}</h2>
       <p className="inline-block mt-3 px-3 py-1 bg-blue-100 text-blue-700 text-sm font-medium rounded-full">{project.tech}</p>
       <p className="mt-4 text-gray-700 leading-relaxed">{project.description}</p>
-      <button className="mt-6 px-5 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-700 trasition cursor-pointer" onClick={()=> navigate(-1)}>Back</button>
+      <button className="mt-6 px-5 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-700 transition cursor-pointer" onClick={()=> navigate(-1)}>Back</button>
     </div>
   );
 }
