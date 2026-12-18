@@ -7,21 +7,21 @@ function Home() {
   return (
     <div className="min-h-[calc(100vh-73px)] flex items-center bg-gradient-to-b from-white to-gray-50">
       <div className="max-w-4xl mx-auto px-6 py-20 text-center">
-        {/* Status Badge */}
+    
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-sm font-medium mb-8">
           <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
           Available for Full Stack Projects
         </div>
 
-        {/* Main Heading with Gradient */}
+        
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-gray-900">
           Hi, I'm{" "}
           <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-            Harsimran
+            Harsimran Singh
           </span>
         </h1>
 
-        {/* Subtitle */}
+  
         <p className="mt-6 text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
           <span className="font-semibold text-gray-900">Full Stack Developer</span>{" "}
           specializing in building fast, responsive interfaces and scalable APIs with{" "}
@@ -31,7 +31,7 @@ function Home() {
           <span className="font-semibold text-gray-800">Tailwind CSS</span>.
         </p>
 
-        {/* Action Buttons */}
+     
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/project"
@@ -47,7 +47,6 @@ function Home() {
           </Link>
         </div>
 
-        {/* Full Stack Technologies */}
         <div className="mt-14 pt-8 border-t border-gray-200/80 space-y-5">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-3">
