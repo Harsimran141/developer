@@ -10,10 +10,20 @@ function Contact() {
         <div>
           <p className="text-sm font-semibold text-gray-500 uppercase">Email</p>
           <a
-            href="mailto:your-email@example.com"
+            href="mailto:harsimran141@gmail.com"
             className="text-lg text-blue-600 hover:underline"
           >
             harsimran141@gmail.com
+          </a>
+        </div>
+
+        <div>
+          <p className="text-sm font-semibold text-gray-500 uppercase">Phone</p>
+          <a
+            href="tel:+19053584300"
+            className="text-lg text-blue-600 hover:underline"
+          >
+            +1 (905) 358-4300
           </a>
         </div>
 
@@ -30,12 +40,12 @@ function Contact() {
             github.com/aicodewebdev-del
           </a>
         </div>
-       
+
         <div>
           <p className="text-sm font-semibold text-gray-500 uppercase">
             Location
           </p>
-          <p className="text-lg text-gray-900">Ontario,Brampton, Canada</p>
+          <p className="text-lg text-gray-900">Brampton, Ontario, Canada</p>
         </div>
       </div>
     </div>
