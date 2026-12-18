@@ -8,7 +8,7 @@ function Projectdata() {
     return <h2>Project Not found</h2>;
   }
   return (
-    <div className="max-w-2xl  mx-auto mt-10 bg-white rounded-xl">
+    <div className="max-w-2xl p-6 shadow-md  mx-auto mt-10 bg-white rounded-xl">
       <h1 className="text-sm font-semibold text-gray-500">Projects Details</h1>
       <h2 className="text-3xl font-bold text-gray-900 mt-2">{project.title}</h2>
       <p className="inline-block mt-3 px-3 py-1 bg-blue-100 text-blue-700 text-sm font-medium rounded-full">{project.tech}</p>
