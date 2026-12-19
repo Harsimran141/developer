@@ -1,11 +1,16 @@
 function Skill() {
   const skills = [
+    // Frontend
     "HTML",
     "CSS",
     "JavaScript",
     "React",
     "Next.js",
     "Tailwind CSS",
+
+    "React Native",
+    "Expo",
+    "React Navigation",
 
     "Node.js",
     "Express.js",
