@@ -5,6 +5,7 @@ import About from "./About";
 import Contact from "./Contact";
 import Skill from "./Skill";
 import Project from "./Project";
+import Footer from "./Footer";
 function App(){
   return(
 <div>
@@ -17,7 +18,7 @@ function App(){
      <Route path="/skill" element={<Skill/>}/>
     
     </Routes>
- 
+ <Footer/>
 </div>
       
   )
