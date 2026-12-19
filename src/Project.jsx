@@ -159,7 +159,7 @@ function Project() {
     return PROJECTS.filter((p) => {
       const matchesCategory = category === "All" || p.category === category;
       const matchesQuery =
-        !q ||
+        q === "" ||
         p.title.toLowerCase().includes(q) ||
         p.description.toLowerCase().includes(q) ||
         p.tech.some((t) => t.toLowerCase().includes(q));
@@ -198,7 +198,7 @@ function Project() {
                   type="button"
                   onClick={() => setCategory(item)}
                   aria-pressed={active}
-                  className={`rounded-full px-4 py-2 text-sm font-medium transition-all duration-200 ${focusRing} ${
+                  className={`rounded-full px-4 py-2 text-sm font-medium transition-all duration-200 cursor-pointer ${focusRing} ${
                     active
                       ? "bg-gradient-to-r from-sky-500 to-indigo-500 text-white shadow-lg shadow-sky-500/25"
                       : "border border-white/10 text-gray-400 hover:bg-white/10 hover:text-white"
@@ -254,7 +254,7 @@ function Project() {
             <button
               type="button"
               onClick={resetFilters}
-              className={`mt-5 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-semibold text-gray-200 transition-colors hover:bg-white/10 hover:text-white ${focusRing}`}
+              className={`mt-5 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-semibold text-gray-200 transition-colors hover:bg-white/10 hover:text-white cursor-pointer ${focusRing}`}
             >
               Clear filters
             </button>
