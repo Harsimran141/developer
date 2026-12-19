@@ -1,7 +1,9 @@
+
 function Home(){
     return(
         <div>
-            Home
+          <h1>Harsimran singh</h1>
+          <p>Frontend and Backend Developer</p>
         </div>
     )
 }
