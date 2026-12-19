@@ -5,7 +5,7 @@ import profileImg from "./assets/Image.jpg";
 
 
 const PROFILE = {
-  name: "Harsimran Singh",
+  name: "Harsimran Boparai",
   role: "Full-Stack Web Developer",
   badge: "My Portfolio",
   bio: "I build modern, responsive web applications using React, Next.js, Tailwind CSS, and Node.js, turning ideas into clean and fast digital experiences.",
@@ -35,7 +35,7 @@ const BUTTON_VARIANTS = {
 function ProfilePhoto({ src, name }) {
   return (
     <div className="relative shrink-0">
-      {/* Decorative glow: hidden from screen readers, animation respects reduced-motion */}
+      
       <div
         aria-hidden="true"
         className="absolute -inset-2 rounded-full bg-yellow-400/20 blur-xl motion-safe:animate-pulse"
