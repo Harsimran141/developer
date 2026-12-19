@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router";
-import profileImg from "./assets/profile.jpg";
+import profileImg from "./assets/Image.jpg";
 
 function Home() {
   return (
