@@ -6,7 +6,7 @@ function About() {
       <div className="max-w-2xl text-center space-y-4">
         <h1 className="text-3xl font-bold text-yellow-400">About Me</h1>
        <p className="text-gray-300 leading-relaxed">
-          Hi, I am Harsimranpal Singh, a passionate Full-Stack Developer based in
+          Hi, I am Harsimran Singh, a passionate Full-Stack Developer based in
           Brampton, Ontario. I build responsive web applications using HTML,
           CSS, JavaScript, React, Next.js, Tailwind CSS, and Node.js. I enjoy
           learning new technologies, solving problems step by step, and turning

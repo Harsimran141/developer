@@ -2,9 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import profileImg from "./assets/Image.jpg";
 
-/* -------------------------------------------------------------------------- */
-/*  Content (edit text here, not inside the JSX)                              */
-/* -------------------------------------------------------------------------- */
+
 
 const PROFILE = {
   name: "Harsimran Singh",
@@ -18,9 +16,7 @@ const ACTIONS = [
   { label: "Contact Me", to: "/contact", variant: "secondary" },
 ];
 
-/* -------------------------------------------------------------------------- */
-/*  Styles (kept in one place so they are easy to change and reuse)           */
-/* -------------------------------------------------------------------------- */
+
 
 const BUTTON_BASE =
   "inline-flex items-center justify-center rounded-lg px-6 py-2.5 font-semibold " +
@@ -35,9 +31,6 @@ const BUTTON_VARIANTS = {
     "border border-gray-400 text-white hover:border-yellow-400 hover:text-yellow-400",
 };
 
-/* -------------------------------------------------------------------------- */
-/*  Small reusable components                                                 */
-/* -------------------------------------------------------------------------- */
 
 function ProfilePhoto({ src, name }) {
   return (
@@ -68,9 +61,7 @@ function ActionButton({ to, label, variant }) {
   );
 }
 
-/* -------------------------------------------------------------------------- */
-/*  Page                                                                      */
-/* -------------------------------------------------------------------------- */
+
 
 function Home() {
   const { name, role, badge, bio } = PROFILE;
