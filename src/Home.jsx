@@ -2,58 +2,112 @@ import React from "react";
 import { Link } from "react-router";
 import profileImg from "./assets/Image.jpg";
 
-function Home() {
-  return (
-    <div className="flex flex-col md:flex-row-reverse justify-center items-center gap-10 md:gap-16 min-h-screen bg-gray-900 text-white px-6 py-12">
-      
-      {/* ਫੋਟੋ ਸੈਕਸ਼ਨ */}
-      <div className="relative">
-        <div className="absolute -inset-2 rounded-full bg-yellow-400/20 blur-xl animate-pulse"></div>
-        <img
-          src={profileImg}
-          alt="Harsimran Singh"
-          className="relative w-56 h-56 md:w-72 md:h-72 rounded-full object-cover border-4 border-yellow-400 shadow-2xl hover:scale-105 transition duration-500"
-        />
-      </div>
+/* -------------------------------------------------------------------------- */
+/*  Content (edit text here, not inside the JSX)                              */
+/* -------------------------------------------------------------------------- */
 
-      {/* ਟੈਕਸਟ ਸੈਕਸ਼ਨ */}
-      <div className="flex flex-col items-center md:items-start text-center md:text-left gap-4 max-w-xl">
-        <span className="px-4 py-1 text-sm font-semibold text-yellow-400 border border-yellow-400/40 rounded-full bg-yellow-400/10 tracking-wider uppercase">
-          My Portfolio
+const PROFILE = {
+  name: "Harsimran Singh",
+  role: "Full-Stack Web Developer",
+  badge: "My Portfolio",
+  bio: "I build modern, responsive web applications using React, Next.js, Tailwind CSS, and Node.js, turning ideas into clean and fast digital experiences.",
+};
+
+const ACTIONS = [
+  { label: "View Projects", to: "/project", variant: "primary" },
+  { label: "Contact Me", to: "/contact", variant: "secondary" },
+];
+
+/* -------------------------------------------------------------------------- */
+/*  Styles (kept in one place so they are easy to change and reuse)           */
+/* -------------------------------------------------------------------------- */
+
+const BUTTON_BASE =
+  "inline-flex items-center justify-center rounded-lg px-6 py-2.5 font-semibold " +
+  "transition duration-300 motion-safe:hover:scale-105 " +
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400 " +
+  "focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900";
+
+const BUTTON_VARIANTS = {
+  primary:
+    "bg-yellow-400 text-black shadow-lg shadow-yellow-400/20 hover:bg-yellow-300",
+  secondary:
+    "border border-gray-400 text-white hover:border-yellow-400 hover:text-yellow-400",
+};
+
+/* -------------------------------------------------------------------------- */
+/*  Small reusable components                                                 */
+/* -------------------------------------------------------------------------- */
+
+function ProfilePhoto({ src, name }) {
+  return (
+    <div className="relative shrink-0">
+      {/* Decorative glow: hidden from screen readers, animation respects reduced-motion */}
+      <div
+        aria-hidden="true"
+        className="absolute -inset-2 rounded-full bg-yellow-400/20 blur-xl motion-safe:animate-pulse"
+      />
+      <img
+        src={src}
+        alt={`Portrait of ${name}`}
+        width={288}
+        height={288}
+        loading="eager"
+        decoding="async"
+        className="relative h-56 w-56 rounded-full border-4 border-yellow-400 object-cover shadow-2xl transition duration-500 motion-safe:hover:scale-105 md:h-72 md:w-72"
+      />
+    </div>
+  );
+}
+
+function ActionButton({ to, label, variant }) {
+  return (
+    <Link to={to} className={`${BUTTON_BASE} ${BUTTON_VARIANTS[variant]}`}>
+      {label}
+    </Link>
+  );
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Page                                                                      */
+/* -------------------------------------------------------------------------- */
+
+function Home() {
+  const { name, role, badge, bio } = PROFILE;
+
+  return (
+    <main className="flex min-h-screen flex-col items-center justify-center gap-10 bg-gray-900 px-6 py-12 text-white md:flex-row-reverse md:gap-16">
+      <ProfilePhoto src={profileImg} name={name} />
+
+      <section
+        aria-labelledby="home-heading"
+        className="flex max-w-xl flex-col items-center gap-4 text-center md:items-start md:text-left"
+      >
+        <span className="rounded-full border border-yellow-400/40 bg-yellow-400/10 px-4 py-1 text-sm font-semibold uppercase tracking-wider text-yellow-400">
+          {badge}
         </span>
 
-        <h1 className="text-4xl md:text-5xl font-bold leading-tight">
-          Hi, I'm <span className="text-yellow-400">Harsimran Singh</span>
+        <h1
+          id="home-heading"
+          className="text-4xl font-bold leading-tight md:text-5xl"
+        >
+          Hi, I&apos;m <span className="text-yellow-400">{name}</span>
         </h1>
 
-        <h2 className="text-xl md:text-2xl text-gray-300 font-medium">
-          Full-Stack Web Developer
-        </h2>
+        <p className="text-xl font-medium text-gray-300 md:text-2xl">{role}</p>
 
-        <p className="text-gray-400 leading-relaxed">
-          I build modern, responsive web applications using React, Next.js,
-          Tailwind CSS, and Node.js. Turning ideas into clean and fast digital
-          experiences.
-        </p>
+        <p className="leading-relaxed text-gray-400">{bio}</p>
 
-        {/* ਬਟਨ */}
-        <div className="flex flex-wrap justify-center md:justify-start gap-4 mt-2">
-          <Link
-            to="/project"
-            className="px-6 py-2.5 bg-yellow-400 text-black font-semibold rounded-lg hover:bg-yellow-300 hover:scale-105 transition duration-300 shadow-lg shadow-yellow-400/20"
-          >
-            View Projects
-          </Link>
-          <Link
-            to="/contact"
-            className="px-6 py-2.5 border border-gray-400 rounded-lg hover:border-yellow-400 hover:text-yellow-400 hover:scale-105 transition duration-300"
-          >
-            Contact Me
-          </Link>
-        </div>
-      </div>
-
-    </div>
+        <nav
+          aria-label="Primary actions"
+          className="mt-2 flex flex-wrap justify-center gap-4 md:justify-start"
+        >
+          {ACTIONS.map((action) => (
+            <ActionButton key={action.to} {...action} />
+          ))}
+        </nav>
+      </section>
+    </main>
   );
 }
 
