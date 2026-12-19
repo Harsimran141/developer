@@ -7,6 +7,7 @@ function Home(){
           <p>Frontend and Backend Developer</p>
           <Link to="/project">View Project</Link>
           <Link to="/contact">Contact Me</Link>
+         
         </div>
     )
 }

@@ -15,6 +15,7 @@ function App(){
      <Route path="/contact" element={<Contact/>} />
      <Route path="/project" element={<Project/>}/>
      <Route path="/skill" element={<Skill/>}/>
+    
     </Routes>
  
 </div>
