@@ -5,7 +5,7 @@ const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/project", label: "Project" },
-  { to: "/skill", label: "Skill" },
+  { to: "/skills", label: "Skills" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -45,7 +45,7 @@ function Navbar() {
           : "border-transparent bg-gray-900/60 backdrop-blur"
       }`}
     >
-      {/* Gradient accent line */}
+     
       <div className="h-0.5 w-full bg-gradient-to-r from-sky-500 via-indigo-500 to-fuchsia-500" />
 
       <nav
@@ -53,7 +53,7 @@ function Navbar() {
           scrolled ? "py-2.5" : "py-4"
         }`}
       >
-        {/* Logo */}
+       
         <NavLink to="/" className="group flex items-center gap-2.5">
           <span className="relative flex h-2.5 w-2.5">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-400 opacity-75" />
@@ -64,7 +64,7 @@ function Navbar() {
           </span>
         </NavLink>
 
-        {/* Desktop links */}
+       
         <ul className="hidden items-center gap-1 md:flex">
           {links.map(({ to, label }) => (
             <li key={to}>
@@ -75,7 +75,7 @@ function Navbar() {
           ))}
         </ul>
 
-        {/* Hamburger that morphs into an X */}
+      
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
@@ -101,7 +101,7 @@ function Navbar() {
         </button>
       </nav>
 
-      {/* Mobile menu: smooth height slide + staggered links */}
+   
       <div
         className={`grid transition-all duration-300 ease-out md:hidden ${
           open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
