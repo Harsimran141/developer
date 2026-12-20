@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/project", label: "Project" },
-  { to: "/skill", label: "Skill" },
+  { to: "/skills", label: "Skills" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -65,7 +65,7 @@ function Footer() {
             </p>
           </div>
 
-          {/* Navigation */}
+    
           <nav aria-label="Footer" className="md:justify-self-center">
             <h2 className="text-sm font-semibold text-white">Navigation</h2>
             <ul className="mt-4 space-y-2.5">
@@ -82,7 +82,7 @@ function Footer() {
             </ul>
           </nav>
 
-          {/* Connect */}
+   
           <div className="md:justify-self-end">
             <h2 className="text-sm font-semibold text-white">Get in touch</h2>
             <a
@@ -110,7 +110,7 @@ function Footer() {
           </div>
         </div>
 
-        {/* Bottom bar */}
+      
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-sm sm:flex-row">
           <p>
             &copy; {year} <span className="font-medium text-gray-200">{PROFILE.name}</span>. All rights
