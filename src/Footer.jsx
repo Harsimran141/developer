@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 
 const PROFILE = {
-  name: "Harsimranpal Singh",
+  name: "Harsimran Boparai",
   role: "Full-Stack Developer",
   location: "Brampton, Ontario",
   github: "https://github.com/aicodewebdev-del",
