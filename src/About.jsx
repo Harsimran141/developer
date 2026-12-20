@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 
 const PROFILE = {
-  name: "Harsimranpal Singh",
+  name: "Harsimran Boparai",
   role: "Full-Stack Developer",
   location: "Brampton, Ontario",
   summary:
@@ -43,7 +43,7 @@ function About() {
         aria-labelledby="about-heading"
         className="mx-auto max-w-4xl px-6 py-16 sm:py-24"
       >
-        {/* Intro */}
+   
         <header className="space-y-5">
           <p className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-sky-300">
             <span className="h-1.5 w-1.5 rounded-full bg-sky-400" />
@@ -64,7 +64,7 @@ function About() {
           </p>
         </header>
 
-        {/* Tech stack */}
+     
         <section aria-labelledby="stack-heading" className="mt-12">
           <h2 id="stack-heading" className="text-lg font-semibold text-white">
             Technologies I work with
@@ -81,7 +81,7 @@ function About() {
           </ul>
         </section>
 
-        {/* Strengths */}
+   
         <section aria-labelledby="strengths-heading" className="mt-12">
           <h2
             id="strengths-heading"
@@ -104,7 +104,7 @@ function About() {
           </ul>
         </section>
 
-        {/* Calls to action */}
+      
         <div className="mt-12 flex flex-wrap gap-4">
           <Link
             to="/skill"
