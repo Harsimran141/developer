@@ -148,7 +148,7 @@ function Skills() {
             id="skills-heading"
             className="text-4xl font-bold tracking-tight sm:text-5xl"
           >
-            My skills
+            My Skills
           </h1>
           <p className="leading-relaxed text-gray-300">
             {TOTAL_SKILLS} technologies and tools across {SKILL_GROUPS.length}{" "}
