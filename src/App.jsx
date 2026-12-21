@@ -3,7 +3,7 @@ import Navbar from "./Navbar";
 import Home from "./Home";
 import About from "./About";
 import Contact from "./Contact";
-import Skill from "./Skill";
+import Skills from "./Skills";
 import Project from "./Project";
 import Footer from "./Footer";
 function App(){
@@ -15,7 +15,7 @@ function App(){
      <Route path="/about" element={<About/>}/>
      <Route path="/contact" element={<Contact/>} />
      <Route path="/project" element={<Project/>}/>
-     <Route path="/skill" element={<Skill/>}/>
+     <Route path="/skills" element={<Skills/>}/>
     
     </Routes>
  <Footer/>
