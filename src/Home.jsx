@@ -5,7 +5,7 @@ import profileImg from "./assets/Image.jpg";
 
 
 const PROFILE = {
-  name: "Harsimran Boparai..",
+  name: "Harsimran Boparai",
   role: "Full-Stack Web Developer",
   badge: "My Portfolio",
   bio: "I build modern, responsive web applications using React, Next.js, Tailwind CSS, and Node.js, turning ideas into clean and fast digital experiences.",
